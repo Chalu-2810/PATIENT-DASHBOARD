@@ -1,0 +1,87 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-gray-bg);
+  padding: 24px;
+}
+
+.card {
+  background: var(--color-white);
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.logoText {
+  font-family: var(--font-family-primary);
+  font-weight: 800;
+  font-size: var(--font-size-18);
+  color: var(--color-navy-900);
+}
+
+.logoAccent {
+  color: var(--color-blue-500);
+}
+
+.heading {
+  margin: 0 0 8px;
+}
+
+.error {
+  background-color: var(--color-card-temperature-bg);
+  color: var(--color-orange-alert);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-14);
+  margin: 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-14);
+  padding: 10px 12px;
+  border: 1px solid var(--color-gray-border);
+  border-radius: 8px;
+  color: var(--color-navy-900);
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--color-blue-500);
+  outline-offset: 1px;
+}
+
+.submitButton {
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: 999px;
+  background-color: var(--color-mint-accent);
+  color: var(--color-navy-900);
+  font-family: var(--font-family-primary);
+  font-weight: 700;
+  font-size: var(--font-size-14);
+}
+
+.submitButton:disabled {
+  opacity: 0.7;
+  cursor: default;
+}

@@ -1,0 +1,4 @@
+# Development/testing dependencies. Not needed for running or deploying
+# the app itself - Streamlit Community Cloud only reads requirements.txt.
+-r requirements.txt
+pytest==8.3.3

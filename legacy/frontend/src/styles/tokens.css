@@ -1,0 +1,96 @@
+/* Design tokens extracted from the Adobe XD "HealthCare Dashboard" spec panel.
+   Two corrections made from the raw XD export (documented, not silent):
+   1. font-weight cannot take a px unit — "800px" corrected to "800".
+   2. "titlecase" is not a valid CSS keyword — corrected to "capitalize". */
+
+:root {
+  /* Colors */
+  --color-purple: #705aaa;
+  --color-purple-muted: #cbc8d4;
+  --color-mint-bg: #d8fcf7;
+  --color-mint-accent: #01f0d0;
+  --color-green: #0bd984;
+  --color-navy-900: #072635;
+  --color-navy-800: #0c3d5d;
+  --color-blue-700: #084c77;
+  --color-blue-600: #055a92;
+  --color-blue-500: #006aac;
+  --color-blue-400: #007bc7;
+  --color-gray-secondary: #707070;
+  --color-gray-bg: #f6f6f6;
+  --color-gray-border: #ededed;
+  --color-black: #000000;
+  --color-gray-muted: #878787;
+  --color-white: #ffffff;
+  --color-orange-alert: #ff6200;
+
+  /* Chart-specific accents observed in the mockup (sampled from screenshots,
+     not present in the exported token list) */
+  --color-chart-systolic: #e66fd2;
+  --color-chart-diastolic: #8c6fe6;
+  --color-card-respiratory-bg: #e0f4fd;
+  --color-card-temperature-bg: #fde3e8;
+  --color-card-heartrate-bg: #fde3e8;
+
+  /* Typography */
+  --font-family-primary: 'Manrope', sans-serif;
+  --font-size-14: 14px;
+  --font-size-18: 18px;
+  --font-size-24: 24px;
+  --line-height-19: 19px;
+  --line-height-24: 24px;
+  --line-height-33: 33px;
+  --letter-spacing-0: 0px;
+}
+
+/* Character styles */
+.card-title-24pt {
+  font-family: var(--font-family-primary);
+  font-style: normal;
+  font-weight: 800;
+  font-size: var(--font-size-24);
+  line-height: var(--line-height-33);
+  letter-spacing: var(--letter-spacing-0);
+  color: var(--color-navy-900);
+}
+
+.inner-card-title-18pt {
+  font-family: var(--font-family-primary);
+  font-style: normal;
+  font-weight: bold;
+  font-size: var(--font-size-18);
+  line-height: var(--line-height-24);
+  letter-spacing: var(--letter-spacing-0);
+  color: var(--color-navy-900);
+  text-transform: capitalize;
+}
+
+.body-emphasized-14pt {
+  font-family: var(--font-family-primary);
+  font-style: normal;
+  font-weight: bold;
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-19);
+  letter-spacing: var(--letter-spacing-0);
+  color: var(--color-navy-900);
+}
+
+.body-secondary-info-14pt {
+  font-family: var(--font-family-primary);
+  font-style: normal;
+  font-weight: normal;
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-19);
+  letter-spacing: var(--letter-spacing-0);
+  color: var(--color-gray-secondary);
+}
+
+.body-regular-14 {
+  font-family: var(--font-family-primary);
+  font-style: normal;
+  font-weight: normal;
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-19);
+  letter-spacing: var(--letter-spacing-0);
+  color: var(--color-navy-900);
+}

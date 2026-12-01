@@ -1,0 +1,24 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 60vh;
+  text-align: center;
+  padding: 24px;
+  font-family: var(--font-family-primary);
+}
+
+.title {
+  font-size: var(--font-size-18);
+  font-weight: bold;
+  color: var(--color-orange-alert);
+  margin: 0;
+}
+
+.detail {
+  color: var(--color-gray-secondary);
+  margin: 0;
+  max-width: 420px;
+}

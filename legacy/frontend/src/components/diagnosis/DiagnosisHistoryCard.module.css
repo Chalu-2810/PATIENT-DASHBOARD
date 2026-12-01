@@ -1,0 +1,198 @@
+.card {
+  background: var(--color-white);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  margin: 0;
+}
+
+.bpPanel {
+  background-color: #f5f2fc;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.emptyState {
+  margin: 0;
+  padding: 24px 0;
+  text-align: center;
+}
+
+.bpHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bpTitle {
+  margin: 0;
+}
+
+.rangeLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-gray-secondary);
+  font-size: var(--font-size-14);
+  font-family: var(--font-family-primary);
+}
+
+.bpBody {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.chartWrapper {
+  flex: 1;
+  min-width: 0;
+  min-height: 220px;
+}
+
+.chartCanvas {
+  position: relative;
+  width: 100%;
+  height: 220px;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  min-width: 140px;
+}
+
+.legendItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 6px;
+}
+
+.legendDotSystolic {
+  background-color: var(--color-chart-systolic);
+}
+
+.legendDotDiastolic {
+  background-color: var(--color-chart-diastolic);
+}
+
+.legendLabel {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-14);
+  color: var(--color-navy-900);
+}
+
+.legendValue {
+  font-family: var(--font-family-primary);
+  font-weight: 800;
+  font-size: var(--font-size-24);
+  color: var(--color-navy-900);
+  margin-left: 16px;
+}
+
+.legendLevel {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-14);
+  color: var(--color-gray-secondary);
+  margin-left: 16px;
+}
+
+.vitalsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* Vital stat cards (used by VitalStatCard.jsx) */
+.vitalCard {
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vitalCard--respiratory {
+  background-color: var(--color-card-respiratory-bg);
+}
+
+.vitalCard--temperature {
+  background-color: var(--color-card-temperature-bg);
+}
+
+.vitalCard--heartrate {
+  background-color: var(--color-card-heartrate-bg);
+}
+
+.vitalIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-navy-900);
+}
+
+.vitalLabel {
+  margin: 0;
+}
+
+.vitalValue {
+  margin: 0;
+  font-family: var(--font-family-primary);
+  font-weight: 800;
+  font-size: var(--font-size-24);
+  color: var(--color-navy-900);
+}
+
+.vitalUnit {
+  font-weight: 600;
+  font-size: var(--font-size-14);
+}
+
+.vitalLevel {
+  margin: 0;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-14);
+  color: var(--color-gray-secondary);
+}
+
+@media (max-width: 1100px) {
+  .bpBody {
+    flex-direction: column;
+  }
+
+  .legend {
+    flex-direction: row;
+    gap: 32px;
+  }
+}
+
+/* Vital cards only need to drop to 2 columns at a narrower width than the
+   chart/legend layout does — at exactly 1100px there's still enough room
+   in the content column for 3 comfortably, since the sidebar has already
+   shrunk to 220px by that point. */
+@media (max-width: 900px) {
+  .vitalsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
